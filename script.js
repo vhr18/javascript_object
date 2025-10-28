@@ -7,7 +7,7 @@ const products = [
     { name: '商品3', price: 1200, image: 'images/img03.png', inStock: true },
     { name: '商品4', price: 2100, image: 'images/img04.png', inStock: true },
     { name: '商品5', price: 1600, image: 'images/img05.png', inStock: true },
-    { name: '商品1', price: 1100, image: 'images/img06.png', inStock: true },
+    { name: '商品6', price: 1100, image: 'images/img06.png', inStock: true },
 ];
 
 console.log('商品配列:', products);
